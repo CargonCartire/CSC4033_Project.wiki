@@ -8,3 +8,5 @@ When any of the bulldog's stats are below 16% or above 84%, the bulldog is in it
 
 ## Dead
 When any of the bulldog's stats hits 100% or 0%, the bulldog is changed to its dead state. In this state, the user can no longer interact with the bulldog using the stat buttons. The only thing the user can do it press the "new bulldog" button to create a new instance of the bulldog. This new bulldog is set to the starting happy state, and the number, "Techie X" is iterated up to show how many bulldogs the userbase has gone through. dawgdeath.png is shown for this state.
+
+## Stats and other Variables
