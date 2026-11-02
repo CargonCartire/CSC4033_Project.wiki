@@ -27,9 +27,10 @@ The variable dogImage is set to the image to be used. At the end of the renderBu
 <img width="688" height="386" alt="image" src="https://github.com/user-attachments/assets/effcbe35-aad4-4047-a97a-0271abb421e6" />
 
 ## Leaderboard
-[The leaderboard is not yet implemented] The leaderboard ranks every user by their affinity score.
+The leaderboard ranks every user by their affinity score.
 
 ### Implementation
+This logic of this feature is not yet implemented. The leaderboard on the user interface is filled with placeholder names
 
 ## Food Stat
 Blah blah blah this is the food stat
