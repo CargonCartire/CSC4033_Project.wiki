@@ -14,9 +14,7 @@ The bar is only cosmetic at this point and stays at its default value.
 This portion shows an overall picture of how well the community has been playing the game. The dog's name: Techie [number] shows which iteration of the dog the community is on. If this number is high, it means the community has not been taking care of the dogs. The age of the dog is displayed in days, and the stats of the given dog will drain faster as the dog ages.
 
 ### Implementation
-The name and age are tied to object variables in bulldogbundle.js. The startGame(num) function sets the dog number to the num argument, which is defaulted to 1. When the new dog button is pressed, it calls dogDeath().
-
-<img width="526" height="120" alt="image" src="https://github.com/user-attachments/assets/f9f0d0f3-31b6-4545-aec2-d0da8303fe61" />
+The name and age are tied to object variables in bulldogbundle.js. The startGame(num) function sets the dog number to the num argument, which is defaulted to 1. The num variable is increased by 1 every time the new dog button is pressed.
 
 ## Dog Image
 The dog's image shows its overall state. There is an image for the dog when it has all healthy stats, unhealthy stats, or an out of range stat (death). Additionally, when a user presses one of the stat buttons, an associated picture will appear for a short amount of time to show the user that their input worked.
@@ -33,22 +31,22 @@ The leaderboard ranks every user by their affinity score.
 This logic of this feature is not yet implemented. The leaderboard on the user interface is filled with placeholder names
 
 ## Food Stat
-Blah blah blah this is the food stat
+The food stat increases by 10% when the food button is pressed. All other stats decrease by 2%.
 
 ### Implementation
 
 ## Water Stat
-Blah blah blah this is the water stat
+The water stat increases by 10% when the water button is pressed. All other stats decrease by 2%.
 
 ### Implementation
 
 ## Bath Stat
-Blah blah blah this is the bath stat
+The bath stat increases by 10% when the bath button is pressed. All other stats decrease by 2%.
 
 ### Implementation
 
 ## Sleep Stat
-Blah blah blah this is the sleep stat
+The sleep stat increases by 10% when the sleep button is pressed. All other stats decrease by 2%.
 
 ### Implementation
 
@@ -56,3 +54,6 @@ Blah blah blah this is the sleep stat
 When the dog dies, the only way that a user can interact with him is by using the new dog button. This will create a new dog in its default state.
 
 ### Implementation
+When the new dog button is pressed, it calls dogDeath().
+
+<img width="526" height="120" alt="image" src="https://github.com/user-attachments/assets/f9f0d0f3-31b6-4545-aec2-d0da8303fe61" />
