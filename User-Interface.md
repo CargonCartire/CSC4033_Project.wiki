@@ -30,23 +30,8 @@ The leaderboard ranks every user by their affinity score.
 ### Implementation
 This logic of this feature is not yet implemented. The leaderboard on the user interface is filled with placeholder names
 
-## Food Stat
-The food stat increases by 10% when the food button is pressed. All other stats decrease by 2%.
-
-### Implementation
-
-## Water Stat
-The water stat increases by 10% when the water button is pressed. All other stats decrease by 2%.
-
-### Implementation
-
-## Bath Stat
-The bath stat increases by 10% when the bath button is pressed. All other stats decrease by 2%.
-
-### Implementation
-
-## Sleep Stat
-The sleep stat increases by 10% when the sleep button is pressed. All other stats decrease by 2%.
+## Stat Bars
+A stat increases by 10% when its associated button is pressed. All other stats decrease by 2%.
 
 ### Implementation
 
