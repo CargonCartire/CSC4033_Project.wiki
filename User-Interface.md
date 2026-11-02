@@ -21,9 +21,21 @@ The name and age are tied to object variables in bulldogbundle.js. The startGame
 }`
 
 ## Dog Image
-The dog's image shows its overall state. There is an image for the dog when it has all healthy stats, unhealthy stats, or an out of range stat (death). [This next part is not yet implemented] Additionally, when a user presses one of the stat buttons, an associated picture will appear for a short amount of time to show the user that their input worked.
+The dog's image shows its overall state. There is an image for the dog when it has all healthy stats, unhealthy stats, or an out of range stat (death). Additionally, when a user presses one of the stat buttons, an associated picture will appear for a short amount of time to show the user that their input worked.
 
 ### Implementation
+The variable dogImage is set to the image to be used. At the end of the renderBulldog() function, a series of if-statements set dogImage to the appropriate image based on the dog's state.
+
+`if(bulldog.isDead){
+        dogImage.src = 'images/dawgdeath.png';
+        newDogButton.style.display = 'block';
+    } else if(bulldog.isSick){
+        dogImage.src = 'images/dawgsad.png';
+        newDogButton.style.display = 'none';
+    } else {
+        dogImage.src = 'images/dawghappy.png';
+        newDogButton.style.display = 'none';
+    }`
 
 ## Leaderboard
 [The leaderboard is not yet implemented] The leaderboard ranks every user by their affinity score.
