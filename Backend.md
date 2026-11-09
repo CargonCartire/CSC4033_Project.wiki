@@ -13,3 +13,5 @@ Dynamo DB- The game loads the current current status of the dog from the db, and
 API Gateway- Same as the login page, API Gateway lets the game communicate to the db.
 
 Lambda- Same as login, lets the game actually communicate to API Gateway
+
+
