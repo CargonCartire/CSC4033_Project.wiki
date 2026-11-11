@@ -25,7 +25,13 @@ The variable dogImage is set to the image to be used. At the end of the renderBu
 <img width="688" height="386" alt="image" src="https://github.com/user-attachments/assets/effcbe35-aad4-4047-a97a-0271abb421e6" />
 
 ## Leaderboard
-The leaderboard ranks every user by their affinity score.
+
+This function connects to the cloud and pulls information from User_Info_Table to determine the Users name and affinity points acquired from taking care of the Bulldog
+
+### AWS Connection
+
+To pull data from the User_Info_Table located in the DynamoDB database requires the use of other AWS systems, which was decided to be "API Gateway" and "Lambda function", as well as "Amplify" to be able to run the page locally. Lambda function allows for code written by developers to directly interact with the data 
+
 
 ### Implementation
 This logic of this feature is not yet implemented. The leaderboard on the user interface is filled with placeholder names
