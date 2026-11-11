@@ -30,11 +30,15 @@ This function connects to the cloud and pulls information from User_Info_Table t
 
 ### AWS Connection
 
-To pull data from the User_Info_Table located in the DynamoDB database requires the use of other AWS systems, which was decided to be "API Gateway" and "Lambda function", as well as "Amplify" to be able to run the page locally. Lambda function allows for code written by developers to directly interact with the data 
+To pull data from the User_Info_Table located in the DynamoDB database requires the use of other AWS systems, which was decided to be "API Gateway" and "Lambda function", as well as "Amplify" to be able to run the page locally. Lambda function allows for code written by developers to directly interact with the data and save these data points in a hash-table that temporarily stores the Username and Affinity points.
 
+### Lambda Function
 
-### Implementation
-This logic of this feature is not yet implemented. The leaderboard on the user interface is filled with placeholder names
+This function of AWS allows for our code to directly manipulate the data within DynamoDB, there are 3 event functions within the database "leaderboard-java", "dynamodb-auth-api", and "bulldog_state". within each of those events contains code that accomplishes what each of the titles represent. 
+
+### leaderboard-java
+
+within the lambda function leaderboard-java acts to function as the way to connect the data from database data to the leaderboard of the game, the code for this creates a hash map of the username and affinity value as stated above, this the compares the values of each of the values and returns a sorted list of these pairs and displays this on the game.
 
 ## Stat Bars
 A stat increases by 10% when its associated button is pressed. All other stats decrease by 2%.
