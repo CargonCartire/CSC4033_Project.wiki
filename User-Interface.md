@@ -23,7 +23,7 @@ The affinity reward/punishment is calculated for all 4 stats per button press.
 This section says "Techie [X] ([Y] Years Old)" where X is the number of the dog and Y is its current age. The dog's number increases by 1 when the new dog button is pressed after the dog dies. The dog's age increases every 5 minutes.
 
 ### Age Affecting Stats
-Every 
+Every time the dog's age increases, the drain rate of every stat is increased by 50%, to a maximum of 200% at age 4. Additionally, the maximum stat values increase by 15% every time the dog ages. This max stat increase is not capped, and will increase indefinitely.
 
 ## Dog Image
 The dog's image shows its overall state. There is an image for the dog when it has all healthy stats, unhealthy stats, or an out of range stat (death). Additionally, when a user presses one of the stat buttons, an associated picture will appear for a short amount of time to show the user that their input worked.
