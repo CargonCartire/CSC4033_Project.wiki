@@ -59,7 +59,7 @@ When a stat button is pressed, it also effects the other stats:
 * The Bath button drains Food and Sleep
 * The Sleep button drains Food, Water, and Sleep
 
-
+The buttons drain the same amount that would be drained every 6 seconds normally.
 
 ## New Dog Button
 lorem ipsum
