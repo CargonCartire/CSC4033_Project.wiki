@@ -30,12 +30,15 @@ Health drain in bulldogbundle.js. A passive drain on the stats ticks at them onc
 
 <img width="547" height="588" alt="image" src="https://github.com/user-attachments/assets/0c8da95d-55e1-4f76-9650-98a688904bfc" />
 
-When a player clicks on a stat, it increases that stat by 10. Based which stat is incremented, other stats will be drained. Below is a table on the stats affected
+The stats of the bulldog are created with a cost/benefit model in mind. The idea was to make players play smart about which stats get incremented based on the others. When a player clicks on a stat, it increases that stat by 10. Based which stat is incremented, other stats will be drained. Below is a table on the stats: affected
 | Stat | Affected |
+| --- | --- |
 | food | sleep, water |
 | water | sleep, bath |
 | bath | food and water |
 | sleep | all other stats | 
+
+A stat that is decreased through this function will drain by 2 if the stat is not in the warning/danger range, but if it is, it will decrement by only 1.
 
 <img width="239" height="184" alt="image" src="https://github.com/user-attachments/assets/1182bcfa-92a3-4567-8f84-69880eca488f" />
 
