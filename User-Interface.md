@@ -29,7 +29,5 @@ within the lambda function leaderboard-java acts to function as the way to conne
 ## Stat Bars
 A stat increases by 10% when its associated button is pressed. All other stats decrease by 2%.
 
-### Implementation
-
 ## New Dog Button
 When the dog dies, the only way that a user can interact with him is by using the new dog button. This will create a new dog in its default state.
