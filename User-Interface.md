@@ -20,7 +20,10 @@ The affinity reward/punishment is calculated for all 4 stats per button press.
 
 
 ## Dog Name and Age
-This portion shows an overall picture of how well the community has been playing the game. The dog's name: Techie [number] shows which iteration of the dog the community is on. If this number is high, it means the community has not been taking care of the dogs. The age of the dog is displayed in days, and the stats of the given dog will drain faster as the dog ages.
+This section says "Techie [X] ([Y] Years Old)" where X is the number of the dog and Y is its current age. The dog's number increases by 1 when the new dog button is pressed after the dog dies. The dog's age increases every 5 minutes.
+
+### Age Affecting Stats
+Every 
 
 ## Dog Image
 The dog's image shows its overall state. There is an image for the dog when it has all healthy stats, unhealthy stats, or an out of range stat (death). Additionally, when a user presses one of the stat buttons, an associated picture will appear for a short amount of time to show the user that their input worked.
