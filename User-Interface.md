@@ -1,8 +1,23 @@
+## Overview
+These UI elements exist in bulldog.html, are styled by bulldogbundle.css, and function from bulldogbundle.js. Every element of the UI is shared across every user, so they can all see the same health value or food stat value, for example. Only the affinity score is specific to each individual user.
+
 ## Health Bar
-When one of the dog's stats is completely full or empty, the dog's health will slowly drain. If the health reaches 0%, the dog will be dead. Health will slowly regenerate when all of the dog's stats are in the healthy range.
+When one of the dog's stats is in the danger zone, the dog's health will slowly drain. If the health reaches 0%, the dog dies. Health slowly regenerates when no stats are in the danger zone.
 
 ## Affinity Display
-Unlike the other bars and stats, the affinity bar is unique to each user, and represents how well the user has been taking care of the dog. This value will be used for the leaderboard. The bar will increase if the user increases one of the stats without driving the stats out of the healthy range. If the user drives a stat out of the healthy range, the affinity will decrease.
+Unlike the other bars and stats, the affinity display is unique to each user. This value is used for the leaderboard. 
+
+### Affinity Rewards and Punishments
+Affinity reward or punishment is given for the direct effects of a button press:
+* +20 by default
+* -20 for causing a normal stat to become yellow
+* -40 for causing a yellow stat to become red
+* -100 for causing red stat to enter danger zone
+* -10 for causing a non-blue stat to become farther from normal (further from 50%)
+* +10 for improving a stat condition (red to yellow etc.), any penalties for this stat are waived
+
+The affinity reward/punishment is calculated for all 4 stats per button press.
+
 
 ## Dog Name and Age
 This portion shows an overall picture of how well the community has been playing the game. The dog's name: Techie [number] shows which iteration of the dog the community is on. If this number is high, it means the community has not been taking care of the dogs. The age of the dog is displayed in days, and the stats of the given dog will drain faster as the dog ages.
