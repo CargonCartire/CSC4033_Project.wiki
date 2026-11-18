@@ -20,12 +20,12 @@ This file provides all of the styling to only bulldog.html.
 ## bulldogbundle.js
 This handles the behavior of the game that is visible from the browser. It connects the html to the backend. 
 ### Functions:
-renderBulldog(): Updates the state of everything on the game screen (health, affinity, button pressability, etc.)
-syncGame(): Gets the shared game state from the backend or sends a user action to the backend.
-pollGame(): Regularly calls syncGame to keep state shared.
-showTemporaryImage(): Switches dog image to relevant stat increase image. This is client-side only to prevent image chaos.
-renderLeaderboard(): Takes leaderboard from backend and displays it.
-dogDeath(): Switches dog to death image, disables stat buttons, and creates new dog button.
+* renderBulldog(): Updates the state of everything on the game screen (health, affinity, button pressability, etc.)
+* syncGame(): Gets the shared game state from the backend or sends a user action to the backend.
+* pollGame(): Regularly calls syncGame to keep state shared.
+* showTemporaryImage(): Switches dog image to relevant stat increase image. This is client-side only to prevent image chaos.
+* renderLeaderboard(): Takes leaderboard from backend and displays it.
+* dogDeath(): Switches dog to death image, disables stat buttons, and creates new dog button.
 
 
 # Backend Files
