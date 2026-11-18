@@ -1,6 +1,8 @@
 ## Overview
 These UI elements exist in bulldog.html, are styled by bulldogbundle.css, and function from bulldogbundle.js. Every element of the UI is shared across every user, so they can all see the same health value or food stat value, for example. Only the affinity score is specific to each individual user.
 
+## Dashboard
+
 ## Health Bar
 When one of the dog's stats is in the danger zone, the dog's health will slowly drain. If the health reaches 0%, the dog dies. Health slowly regenerates when no stats are in the danger zone.
 
