@@ -30,7 +30,32 @@ This handles the behavior of the game that is visible from the browser. It conne
 
 # Backend Files
 ## presence-metric.js
+The point of the file is track the number of concurrent users on "Feed Yo Bulldog"
+
+While a user has the game open, the browser sends periodic requests to /api/presence. The api identifies the logged in user and updates the lastSeen timestamp in DynamoDB. Each account has one record, so opening multiple tabs is seen as one player. EventBridge triggers Lambda once a minute. The function scans the DyanmoDB table configured by PRESENCE_TABLE and counts whose last request was within the past 2 minutes. Lambda publishes the total amount of concurrent players to the ConcurrentPlayers metric in the BulldogGame CloudWatch Dashboard.
 
 ## server.js
+The server.js file is used for the back end for the actual game. It manages player accounts and sessions. Records when signed-in players have the game open, and serves the game's pages and assests. It exports the game as an AWS Lambda handler using serverless-http.
+
+1. POST /api/signup
+Validates the signup form, hashes the passwords with bcrypt, creates the account in DB with 0 affinity and signs the player in
+
+2. POST /api/login
+Checks the password, starts a session, and returns the player's username and affinity points
+
+3. GET /api/me
+Verifies the session and reads the player's current profile and affinity points from the User_Info_Table in DynamoDB
+
+4. POST /api/logout
+Clears the browser's session cookie
+
+When the game sends a request to POST /api/presence, server.js verfies the session and updates the account's lastSeen timestamp in DynamoDB.
 
 ## shared-game.js
+this file makes sure that every user taking care of the same dog, and that the dog keeps updating when everyone is off.
+
+1. GET /api/game
+Advances the game to the current server time and returns the shared dog, state version, and signed-in player's affinity points
+
+POST /api/game/action
+Applies a care action (food, water, bath, or sleep) or starts a new dog with newDog after the current dog dies.
