@@ -43,7 +43,7 @@ To pull data from the User_Info_Table located in the DynamoDB database requires 
 
 ### Lambda Function
 
-This function of AWS allows for our code to directly manipulate the data within DynamoDB, there are 3 event functions within the database "leaderboard-java", "dynamodb-auth-api", and "bulldog_state". within each of those events contains code that accomplishes what each of the titles represent. 
+This function of AWS allows for our code to directly manipulate the data within DynamoDB, there are 3 event functions within the database "leaderboard-java", "dynamodb-auth-api", and "bulldog_state". within each of those events contains code that accomplishes what each of the titles represent. Lambda looks or an event that triggers code uploaded to it, for the bulldogs internal stats all values are in bulldog_state, such as when someone signs into the game dynamodb-auth-api will be called to handle such information
 
 ### leaderboard-java
 
