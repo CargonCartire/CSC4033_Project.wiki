@@ -26,12 +26,12 @@ Send JSON request bodies with `Content-Type: application/json`. The Express JSON
 
 For example, a player feeding dog number 3 sends this body to `POST /api/game/action`:
 
-```json
+
 {
   "action": "food",
   "dogNum": 3
 }
-```
+
 
 Use the latest returned `dog.num` as `dogNum`. The `version` field tracks revisions to the stored record and is used internally for concurrency. Game endpoints send `Cache-Control: no-store`. The saved browser bundle schedules another game poll roughly one second after the previous polling cycle.
 
