@@ -1,7 +1,7 @@
 ## Health Bar
 When one of the dog's stats is completely full or empty, the dog's health will slowly drain. If the health reaches 0%, the dog will be dead. Health will slowly regenerate when all of the dog's stats are in the healthy range.
 
-## Affinity Bar
+## Affinity Display
 Unlike the other bars and stats, the affinity bar is unique to each user, and represents how well the user has been taking care of the dog. This value will be used for the leaderboard. The bar will increase if the user increases one of the stats without driving the stats out of the healthy range. If the user drives a stat out of the healthy range, the affinity will decrease.
 
 ## Dog Name and Age
