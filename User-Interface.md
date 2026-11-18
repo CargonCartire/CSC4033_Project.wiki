@@ -28,7 +28,7 @@ Every time the dog's age increases, the drain rate of every stat is increased by
 The dog's image is defaulted to dawghappy.png. The picture will change depending on the state of the dog. When the dog has at least one stat that isn't in the healthy range, the picture is switched to dawgsad.png. If the dog is dead, the image is switched to dawgdeath.png.
 
 ### Stat-related Images
-
+When a stat button is pressed, the image switches to the relevant image (dawgeat.png, dawgsleep.png, dawgbath.png, dawgsleep.png) for 1 second before switching the image back to one of the default state images. This image change is client-side only or else it would be too chaotic seeing the dog rapidly flip between images. dawgdeath.png always has priority over a stat image. 
 
 ## Leaderboard
 
