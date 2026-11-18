@@ -26,7 +26,7 @@ This handles the behavior of the game that is visible from the browser. It conne
 * showTemporaryImage(): Switches dog image to relevant stat increase image. This is client-side only to prevent image chaos.
 * renderLeaderboard(): Takes leaderboard from backend and displays it.
 * dogDeath(): Switches dog to death image, disables stat buttons, and creates new dog button.
-
+* sendPresence(): Notifies the backend that a user is online. Used to track concurrent player count.
 
 # Backend Files
 ## presence-metric.js
