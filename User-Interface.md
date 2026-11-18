@@ -62,4 +62,4 @@ When a stat button is pressed, it also effects the other stats:
 The buttons drain the same amount that would be drained every 6 seconds normally.
 
 ## New Dog Button
-lorem ipsum
+When the dog dies (see the Bulldog State section), the New Dog button will appear under the dog image. When this button is pressed, the dog's number will increment by 1, the dog's age will reset to 0, and the stats will be set to their default values. While the New Dog button is showing, the user will not be able to press any of the stat buttons.
