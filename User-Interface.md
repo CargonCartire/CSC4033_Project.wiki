@@ -47,7 +47,19 @@ This function of AWS allows for our code to directly manipulate the data within 
 within the lambda function leaderboard-java acts to function as the way to connect the data from database data to the leaderboard of the game, the code for this creates a hash map of the username and affinity value as stated above, this the compares the values of each of the values and returns a sorted list of these pairs and displays this on the game.
 
 ## Stat Bars
-lorem ipsum
+Each stat is its own separate value, with a minimum value of 0 and a starting maximum value of 100 (the maximum will increase as the dog ages). Pressing one of the stat increase buttons adds 10 to the stat, disables the buttons for the user for 1 second, and switches the dog image for 1 second. Stats drain 2 points every 6 seconds, or 1 point if the stat is below 20%. 
+
+### Stat Levels
+When a stat is between 25% and 75%, the stat is at a normal range. If the stat is 10% or less outside of the normal range, the stat turns yellow. If the stat is outside of yellow range but still between 0% and 100%, the stat turns red. If the stat is at 0% or 100%, the stat is in the danger zone and health will drain.
+
+### Stat Interactions
+When a stat button is pressed, it also effects the other stats:
+* The Food button drains Water and Sleep
+* The Water button drains Bath and Sleep
+* The Bath button drains Food and Sleep
+* The Sleep button drains Food, Water, and Sleep
+
+
 
 ## New Dog Button
 lorem ipsum
