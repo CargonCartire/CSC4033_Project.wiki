@@ -8,14 +8,16 @@ This condition indicates when a stat is too high or too low. When any of the bul
 
 <img width="420" height="358" alt="image" src="https://github.com/user-attachments/assets/b00a800b-e638-4da9-b694-bcf9a6cf764c" />
 
-This is indicated to the user with a red bar for the respective stat and dawgsad.png being displayed.
+Sick checking in bulldogbundle.js
+
+Based on the sick level, the dog's health will decrease by that level until the health is 0 or the stats are out of the danger zone. This is indicated to the user with a red bar for the respective stat and dawgsad.png being displayed.
 
 ## Dead
 When the sick bulldog loses all it's health, the state of bulldog is changed to dead. When dead, the user can no longer interact with the bulldog using the stat buttons. The only thing the user can do it press the "new bulldog" button to create a new instance of the bulldog. This new bulldog is set to the starting happy state, and the number, "Techie X" is iterated up to show how many bulldogs the userbase has gone through. dawgdeath.png is shown for this state.
 
 <img width="194" height="125" alt="image" src="https://github.com/user-attachments/assets/a79bef73-d5a7-4400-b85c-35fd65b1893a" />
 
-Handled in BulldogBundle.js
+Death detection in bulldogbundle.js
 
 ## Stats and other Variables
 The bulldog has 4 stats: Food, water, bath, and sleep. When starting the game, they are all set to 50 as shown in the image below.
