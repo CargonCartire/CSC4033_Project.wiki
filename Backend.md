@@ -2,7 +2,7 @@
 
 ## Scope and architecture
 
-This reference covers the saved Bulldog Game backend. The main implementation uses the presence-enabled server.js, the flat-score shared-game.js, and presence-metric.js. Saved alternatives for affinity scoring and high-resolution metrics are described below. Confirm which files are deployed before using this page as production documentation.
+This reference covers the saved Bulldog Game backend. The main implementation uses the presence-enabled server.js, the flat-score shared-game.js, and presence-metric.js.
 
 - **API Lambda.** server.js builds an Express application and exports its handler through serverless-http. The browser calls its authentication, gameplay, and presence endpoints.
 - **Game module.** shared-game.js registers routes on the Express app and uses the API's DynamoDB client and authentication middleware.
