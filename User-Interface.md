@@ -47,7 +47,7 @@ This function of AWS allows for our code to directly manipulate the data within 
 within the lambda function leaderboard-java acts to function as the way to connect the data from database data to the leaderboard of the game, the code for this creates a hash map of the username and affinity value as stated above, this the compares the values of each of the values and returns a sorted list of these pairs and displays this on the game.
 
 ## Stat Bars
-A stat increases by 10% when its associated button is pressed. All other stats decrease by 2%.
+lorem ipsum
 
 ## New Dog Button
-When the dog dies, the only way that a user can interact with him is by using the new dog button. This will create a new dog in its default state.
+lorem ipsum
