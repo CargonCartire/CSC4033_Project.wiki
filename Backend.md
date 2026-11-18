@@ -58,7 +58,7 @@ Login looks up the normalized email and compares the submitted password with the
 
 Successful signup or login issues a JWT containing the account email. The cookie and JWT expire after seven days. The cookie uses HttpOnly, SameSite=Lax, and path /. Production enables Secure. Protected routes verify the signature and expiration using JWT_SECRET. Logout clears the browser cookie. A signed token remains valid until it expires or its signing secret changes.
 
-## DynamoDB data model
+## DynamoDB 
 
 ### Accounts and shared game table
 
@@ -75,7 +75,7 @@ The database spelling Affinty_Points is part of the storage schema. The API expo
 
 The table configured by PRESENCE_TABLE uses a string partition key named userId. The API takes its value from the verified session email. Each heartbeat overwrites the same account's record with lastSeen in Unix seconds and expiresAt set to 24 hours later. Enable DynamoDB TTL on expiresAt to clean up old records. Active player counts depend on lastSeen, so delayed TTL deletion has no effect on who qualifies.
 
-## Shared dog simulation
+## Shared dog 
 
 Each account sees the same persisted dog. A new dog starts at health 100, maximum stat value 100, care stats of 50, age 0, tick 0, and drain 1. The dog response includes num, max, drain, health, age, food, water, bath, sleep, sickLvl, isDead, and tick.
 
