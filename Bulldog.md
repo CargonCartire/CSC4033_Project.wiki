@@ -8,9 +8,7 @@ This condition indicates when a stat is too high or too low. When any of the bul
 
 <img width="420" height="358" alt="image" src="https://github.com/user-attachments/assets/b00a800b-e638-4da9-b694-bcf9a6cf764c" />
 
-Sick checking in bulldogbundle.js
-
-Based on the sick level, the dog's health will decrease by that level until the health is 0 or the stats are out of the danger zone. This is indicated to the user with a red bar for the respective stat and dawgsad.png being displayed.
+Sick checking in bulldogbundle.js. Based on the sick level, the dog's health will decrease by that level until the health is 0 or the stats are out of the danger zone. This is indicated to the user with a red bar for the respective stat and dawgsad.png being displayed.
 
 ## Dead
 When the sick bulldog loses all it's health, the state of bulldog is changed to dead. When dead, the user can no longer interact with the bulldog using the stat buttons. The only thing the user can do it press the "new bulldog" button to create a new instance of the bulldog. This new bulldog is set to the starting happy state, and the number, "Techie X" is iterated up to show how many bulldogs the userbase has gone through. dawgdeath.png is shown for this state.
@@ -20,10 +18,19 @@ When the sick bulldog loses all it's health, the state of bulldog is changed to 
 Death detection in bulldogbundle.js
 
 ## Stats and other Variables
-The bulldog has 4 stats: Food, water, bath, and sleep. When starting the game, they are all set to 50 as shown in the image below.
+The bulldog has 4 stats: Food, water, bath, and sleep as shown in the image below.
 
 <img width="197" height="286" alt="image" src="https://github.com/user-attachments/assets/b7b7e8d4-6732-4c45-b2ff-575eadb69369" />
 
-A passive drain on the stats ticks at them once every 6 seconds.
+The default when starting the game is 50 for all stats. The maximum value the stats can hold is 100. The stats of this change when the age is updated for the dog.
+
+<img width="239" height="184" alt="image" src="https://github.com/user-attachments/assets/1182bcfa-92a3-4567-8f84-69880eca488f" />
+
+To add challenge to the game, the dog's needs and drain are incremented with the age. The needs increase by 15% and the passive drain by 50% every time the dog ages up. A cap is set on the stat drain to make sure that the drain does not outpace the increment of the stats
+
+<img width="394" height="122" alt="image" src="https://github.com/user-attachments/assets/e0193f2e-30e1-4a8b-bb31-a995e8968cd2" />
+
+Health drain in bulldogbundle.js. A passive drain on the stats ticks at them once every 6 seconds.
 
 <img width="547" height="588" alt="image" src="https://github.com/user-attachments/assets/0c8da95d-55e1-4f76-9650-98a688904bfc" />
+
