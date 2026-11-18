@@ -57,5 +57,5 @@ this file makes sure that every user taking care of the same dog, and that the d
 1. GET /api/game
 Advances the game to the current server time and returns the shared dog, state version, and signed-in player's affinity points
 
-POST /api/game/action
+2. POST /api/game/action
 Applies a care action (food, water, bath, or sleep) or starts a new dog with newDog after the current dog dies.
