@@ -24,13 +24,19 @@ The bulldog has 4 stats: Food, water, bath, and sleep as shown in the image belo
 
 The default when starting the game is 50 for all stats. The maximum value the stats can hold is 100. The stats of this change when the age is updated for the dog.
 
-<img width="239" height="184" alt="image" src="https://github.com/user-attachments/assets/1182bcfa-92a3-4567-8f84-69880eca488f" />
-
-To add challenge to the game, the dog's needs and drain are incremented with the age. The needs increase by 15% and the passive drain by 50% every time the dog ages up. A cap is set on the stat drain to make sure that the drain does not outpace the increment of the stats
-
 <img width="394" height="122" alt="image" src="https://github.com/user-attachments/assets/e0193f2e-30e1-4a8b-bb31-a995e8968cd2" />
 
 Health drain in bulldogbundle.js. A passive drain on the stats ticks at them once every 6 seconds.
 
 <img width="547" height="588" alt="image" src="https://github.com/user-attachments/assets/0c8da95d-55e1-4f76-9650-98a688904bfc" />
 
+When a player clicks on a stat, it increases that stat by 10. Based which stat is incremented, other stats will be drained. Below is a table on the stats affected
+| Stat | Affected |
+| food | sleep, water |
+| water | sleep, bath |
+| bath | food and water |
+| sleep | all other stats | 
+
+<img width="239" height="184" alt="image" src="https://github.com/user-attachments/assets/1182bcfa-92a3-4567-8f84-69880eca488f" />
+
+To add challenge to the game, the dog's needs and drain are incremented with the age. The needs increase by 15% and the passive drain by 50% every time the dog ages up. A cap is set on the stat drain to make sure that the drain does not outpace the increment of the stats
